@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"436e921366597c35","x":-960,"y":-560,"width":400,"height":400,"type":"group","label":"Группа без названия"},
+		{"id":"d838749aacb01365","type":"text","text":"","x":-125,"y":-38,"width":250,"height":60},
+		{"id":"9f55634323c833e6","x":-580,"y":-700,"width":250,"height":60,"type":"text","text":"Группа без названия"},
+		{"id":"14121c6d7a45c5e5","x":-880,"y":-320,"width":250,"height":60,"type":"text","text":""},
+		{"id":"ed4c8ac2151f3df8","type":"file","file":"2-Projects/Иерархическая модель.md","x":-630,"y":-1040,"width":380,"height":340}
+	],
+	"edges":[]
+}

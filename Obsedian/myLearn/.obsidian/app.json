@@ -1,0 +1,11 @@
+{
+  "attachmentFolderPath": "/Files",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "2-Projects",
+  "userIgnoreFilters": [
+    "Templates/",
+    "Files/"
+  ],
+  "showLineNumber": true,
+  "alwaysUpdateLinks": true
+}

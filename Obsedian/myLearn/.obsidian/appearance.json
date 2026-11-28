@@ -1,0 +1,8 @@
+{
+  "showRibbon": false,
+  "theme": "moonstone",
+  "accentColor": "#c846ec",
+  "cssTheme": "Minimal",
+  "baseFontSizeAction": true,
+  "nativeMenus": true
+}
