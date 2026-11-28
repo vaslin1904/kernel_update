@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2-Projects/Сети для самых маленьких.md",
+                "file": "2-Projects/Уровни иерархической модели.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Сети для самых маленьких"
+              "title": "Уровни иерархической модели"
             }
           }
         ],
@@ -114,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2-Projects/Сети для самых маленьких.md",
+                "file": "2-Projects/Уровни иерархической модели.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2-Projects/Сети для самых маленьких.md",
+                "file": "2-Projects/Уровни иерархической модели.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -176,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2-Projects/Сети для самых маленьких.md",
+                "file": "2-Projects/Уровни иерархической модели.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -216,8 +216,8 @@
   },
   "active": "522dcb941065ec2c",
   "lastOpenFiles": [
-    "2-Projects/Porty.md",
     "2-Projects/Сети для самых маленьких.md",
+    "2-Projects/Porty.md",
     "2-Projects/4.-plan-podklyucheniya-oborudovaniya-po-portam.md",
     "2-Projects/L3 IP.md",
     "2-Projects/2.-ip-plan.md",
